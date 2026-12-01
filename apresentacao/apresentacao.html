@@ -426,7 +426,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
       <p class="s">5–7 &nbsp;Disco, CPU e memória <b class="ok">passou</b></p>
       <p class="s">8 &nbsp;Serviço e ping (ICMP) <b class="ok">passou</b></p>
       <p class="s">9 &nbsp;Ações configuradas <b class="ok">passou</b></p>
-      <!--TG1--><p class="s">10–11 &nbsp;Telegram <b class="pend">falta o token</b></p><!--/TG1-->
+      <!--TG1--><p class="s">10–11 &nbsp;Telegram <b class="ok">passou</b></p><!--/TG1-->
     </div>
     <div class="card" style="gap:13px; padding:30px 40px"><h3>Cenários reais</h3>
       <p class="s">12 &nbsp;Disco: Alta, Desastre e resolvido <b class="ok">passou</b></p>
@@ -434,12 +434,12 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
       <p class="s">14 &nbsp;Memória acima de 30% <b class="ok">passou</b></p>
       <p class="s">15 &nbsp;Nginx parado e religado <b class="ok">passou</b></p>
       <p class="s">16 &nbsp;Erro 404 e correção <b class="ok">passou</b></p>
-      <!--TG2--><p class="mu" style="margin-top:auto">Executado em 30/11/2026. Mensagens do Telegram ainda não conferidas.</p><!--/TG2-->
+      <!--TG2--><p class="mu" style="margin-top:auto">Executado em 01/12/2026: 16 passaram, nenhum falhou. Alertas de problema e resolvido enviados ao Telegram.</p><!--/TG2-->
     </div>
   </div>
   <p class="note">$ python tests/run_tests.py <span class="am">--cenarios</span></p>
   <p class="pg">13</p>
-  <aside>Além da demonstração, temos um plano de testes em Python. Os testes de 1 a 11 conferem a configuração, e os de 12 a 16 provocam os problemas de verdade e verificam se o Zabbix abre o alerta e resolve depois. Na última execução, 14 testes passaram, nenhum falhou, e os 2 do Telegram foram pulados por falta do token.</aside>
+  <aside>Além da demonstração, temos um plano de testes em Python. Os testes de 1 a 11 conferem a configuração, e os de 12 a 16 provocam os problemas de verdade e verificam se o Zabbix abre o alerta e resolve depois. Na última execução, os 16 testes passaram, incluindo o envio dos alertas de problema e de resolvido no Telegram.</aside>
 </section>
 
 <!-- 14 · evidências -->
