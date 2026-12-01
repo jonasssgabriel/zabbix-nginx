@@ -128,7 +128,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <div id="slide">
 
 <!-- 1 · capa -->
-<section id="s1" class="ink" data-quem="Lucas Leal" data-titulo="Capa" style="justify-content:space-between; padding:112px 128px">
+<section id="s1" class="ink" data-quem="Jonas Gabriel" data-titulo="Capa" style="justify-content:space-between; padding:112px 128px">
   <p class="loc">Administração e Gerência de Redes · Trabalho Zabbix (G2)</p>
   <div>
     <h1>Zabbix</h1>
@@ -143,7 +143,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 2 · desafio -->
-<section id="s2" class="pap" data-quem="Lucas Leal" data-titulo="O desafio">
+<section id="s2" class="pap" data-quem="Jonas Gabriel" data-titulo="O desafio">
   <p class="loc">O cenário</p>
   <h2>O portal da ConectaTI</h2>
   <div class="row" style="flex:1; margin-top:8px; gap:56px">
@@ -166,7 +166,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 3 · nginx -->
-<section id="s3" class="ink" data-quem="Lucas Leal" data-titulo="Nginx: o que é e por que monitorar">
+<section id="s3" class="ink" data-quem="Jonas Gabriel" data-titulo="Nginx: o que é e por que monitorar">
   <p class="loc">O serviço</p>
   <h2>Nginx: o que é e por que monitorar</h2>
   <div class="row" style="flex:1; margin-top:8px; gap:48px">
@@ -189,7 +189,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
     </div>
   </div>
   <p class="foot">Catatau e amigos · G2</p><p class="pg">03</p>
-  <aside>O Nginx é um servidor web muito usado, que também serve como proxy reverso e balanceador de carga. No nosso trabalho ele publica o portal da empresa. Monitoramos para saber se está no ar, se o servidor tem recursos, ser avisado na hora e recuperar o serviço automaticamente.</aside>
+  <aside>O Nginx é um servidor web muito usado, que também serve como proxy reverso e balanceador de carga. No nosso trabalho ele publica o portal da empresa. Monitoramos para saber se está no ar, se o servidor tem recursos, ser avisado na hora e recuperar o serviço automaticamente. Agora o Samuel mostra como o ambiente foi montado.</aside>
 </section>
 
 <!-- 4 · arquitetura -->
@@ -266,7 +266,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
   <img class="fig" src="img/zbx-host.png" alt="Host do Nginx no Zabbix, com o template do grupo" style="width:1664px">
   <img class="fig" src="img/zbx-triggers.png" alt="As cinco triggers do template" style="width:1360px; align-self:center">
   <p class="foot">Catatau e amigos · G2</p><p class="pg">06</p>
-  <aside>Na tarefa 1 criamos um template com o nome do grupo e do serviço, com dez itens, cinco triggers e três gráficos. Vinculamos ao host do servidor Nginx, que é um container diferente do Zabbix Server, e adicionamos o ICMP Ping. Automatizamos tudo com um script que usa a API do Zabbix, e dá para conferir cada item na tela.</aside>
+  <aside>Na tarefa 1 criamos um template com o nome do grupo e do serviço, com dez itens, cinco triggers e três gráficos. Vinculamos ao host do servidor Nginx, que é um container diferente do Zabbix Server, e adicionamos o ICMP Ping. Automatizamos tudo com um script que usa a API do Zabbix, e dá para conferir cada item na tela. Agora o David mostra o monitoramento de disco, CPU e memória.</aside>
 </section>
 
 <!-- 7 · disco -->
@@ -307,7 +307,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
     </div>
   </div>
   <p class="foot">Lemos o cgroup do container: são os números só deste servidor.</p><p class="pg">08</p>
-  <aside>Em CPU e memória, as triggers disparam quando o uso passa de 30% por um minuto, um valor baixo de propósito para gerar notificações. Um detalhe técnico: dentro de um container, os arquivos comuns do Linux mostram o computador inteiro, então lemos o cgroup, que mostra só este servidor. Nos gráficos aparecem os picos dos nossos testes.</aside>
+  <aside>Em CPU e memória, as triggers disparam quando o uso passa de 30% por um minuto, um valor baixo de propósito para gerar notificações. Um detalhe técnico: dentro de um container, os arquivos comuns do Linux mostram o computador inteiro, então lemos o cgroup, que mostra só este servidor. Nos gráficos aparecem os picos dos nossos testes. Agora o Carlos fala da recuperação automática e do Telegram.</aside>
 </section>
 
 <!-- 9 · serviço -->
@@ -360,11 +360,11 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
     </div>
   </div>
   <p class="foot">Catatau e amigos · G2</p><p class="pg">10</p>
-  <aside>Para o Telegram, criamos um bot no BotFather. O token fica em um arquivo que não vai para o GitHub. No Zabbix habilitamos a mídia Telegram para o usuário Admin e criamos uma ação que vale para todas as triggers do host: ela manda uma mensagem quando o problema abre e outra quando é resolvido.</aside>
+  <aside>Para o Telegram, criamos um bot no BotFather. O token fica em um arquivo que não vai para o GitHub. No Zabbix habilitamos a mídia Telegram para o usuário Admin e criamos uma ação que vale para todas as triggers do host: ela manda uma mensagem quando o problema abre e outra quando é resolvido. Agora o Lucas faz a demonstração ao vivo.</aside>
 </section>
 
 <!-- 11 · demonstração -->
-<section id="s11" class="sig" data-quem="Jonas Gabriel" data-titulo="Demonstração">
+<section id="s11" class="sig" data-quem="Lucas Leal" data-titulo="Demonstração">
   <p class="loc">Ao vivo</p>
   <h2>Demonstração: derrubar o Nginx</h2>
   <div class="g2" style="flex:1; margin-top:24px; gap:0 56px">
@@ -394,7 +394,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 12 · 404 -->
-<section id="s12" class="ink" data-quem="Jonas Gabriel" data-titulo="Problema do grupo: erro 404">
+<section id="s12" class="ink" data-quem="Lucas Leal" data-titulo="Problema do grupo: erro 404">
   <p class="loc">Problema específico</p>
   <h2>Página de orientações com erro 404</h2>
   <div style="display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:40px">
@@ -422,7 +422,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 13 · testes -->
-<section id="s13" class="pap" data-quem="Jonas Gabriel" data-titulo="Testes automatizados">
+<section id="s13" class="pap" data-quem="Lucas Leal" data-titulo="Testes automatizados">
   <p class="loc">Testes</p>
   <h2>Testes automatizados</h2>
   <div class="g2" style="flex:1; margin-top:8px; gap:0 48px">
@@ -451,7 +451,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 14 · evidências -->
-<section id="s14" class="ink" data-quem="Jonas Gabriel" data-titulo="Evidências">
+<section id="s14" class="ink" data-quem="Lucas Leal" data-titulo="Evidências">
   <p class="loc">Resultado</p>
   <h2>Cada alerta abriu e foi resolvido</h2>
   <img class="fig" src="img/3-problemas.png" alt="Histórico de problemas no Zabbix" style="width:1664px; margin-top:8px">
@@ -464,7 +464,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 </section>
 
 <!-- 15 · conclusão -->
-<section id="s15" class="pap" data-quem="Jonas Gabriel" data-titulo="Conclusão">
+<section id="s15" class="pap" data-quem="Lucas Leal" data-titulo="Conclusão">
   <p class="loc">Fechamento</p>
   <h2>Conclusão</h2>
   <div class="row" style="flex:1; margin-top:8px; gap:56px">

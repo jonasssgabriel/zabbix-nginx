@@ -398,18 +398,18 @@ Os slides abrem em <http://localhost:8082>.
 
 | Quem | Slides | Assunto |
 |---|---|---|
-| Lucas Leal | 1 a 3 | Abertura, cenário e Nginx |
+| Jonas Gabriel | 1 a 3 | Abertura, cenário e Nginx |
 | Samuel Matsukami | 4 a 6 | Arquitetura, componentes e template |
 | David Chaves | 7 e 8 | Disco, CPU e memória |
 | Carlos Eduardo | 9 e 10 | Recuperação automática e Telegram |
-| Jonas Gabriel | 11 a 15 | Demonstração, erro 404, testes e conclusão |
+| Lucas Leal | 11 a 15 | Demonstração, erro 404, testes e conclusão |
 | Todos | 16 | Encerramento |
 
 <div align="center">
   <img src="apresentacao/img/slides-capa.png" alt="Capa dos slides: Zabbix + Nginx, grupo Catatau e amigos" width="820">
 </div>
 
-Se o computador falhar, há cópias em [PDF](docs/Apresentacao_Zabbix_Nginx.pdf) e [PowerPoint](docs/Apresentacao_Zabbix_Nginx.pptx). O que cada um fala está no [roteiro](docs/Roteiro_Catatau_e_amigos.pdf).
+Se o computador falhar, há cópias em [PDF](docs/Apresentacao_Zabbix_Nginx.pdf) e [PowerPoint](docs/Apresentacao_Zabbix_Nginx.pptx). O que cada um fala está no [roteiro completo](docs/Roteiro_Catatau_e_amigos.pdf) e no PDF de cada pessoa: [Jonas](docs/roteiros/Roteiro_Jonas.pdf), [Samuel](docs/roteiros/Roteiro_Samuel.pdf), [David](docs/roteiros/Roteiro_David.pdf), [Carlos](docs/roteiros/Roteiro_Carlos.pdf) e [Lucas](docs/roteiros/Roteiro_Lucas.pdf).
 
 <details>
 <summary>Checklist do dia</summary>
@@ -491,7 +491,7 @@ zabbix-nginx/
 │   └── zbx.py                # acesso à API
 ├── apresentacao/             # slides em HTML, fontes e capturas
 ├── apresentacao-nginx/       # configuração do servidor dos slides
-├── docs/                     # slides em PDF e PowerPoint, roteiro
+├── docs/                     # slides em PDF e PowerPoint, roteiros (um por pessoa em roteiros/)
 └── README.md
 ```
 
