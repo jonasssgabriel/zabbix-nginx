@@ -1,5 +1,6 @@
 Prints reais usados nos slides e no README (tirados em 01/12/2026).
 
+slides-capa.png        capa dos slides (usada no README)
 portal-inicio.png      página inicial do portal
 1-portal.png           página de orientações
 erro-404.png           orientações com erro 404 (demo.py erro404)
