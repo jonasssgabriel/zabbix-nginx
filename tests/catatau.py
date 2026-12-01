@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
 """Nomes, itens, triggers e gráficos do trabalho (usados pelo setup e pelos testes)."""
 
-GRUPO = "Catatu e amigos"
-TEMPLATE = "Template Catatu e amigos - Nginx"
-TEMPLATE_VISIVEL = "Catatu e amigos - Nginx"
-HOST_VISIVEL = "Catatu e amigos - Servidor Nginx"
-PAINEL = "Catatu e amigos - Nginx"
+GRUPO = "Catatau e amigos"
+TEMPLATE = "Template Catatau e amigos - Nginx"
+TEMPLATE_VISIVEL = "Catatau e amigos - Nginx"
+HOST_VISIVEL = "Catatau e amigos - Servidor Nginx"
+PAINEL = "Catatau e amigos - Nginx"
 SCRIPT = "Reiniciar Nginx"
-ACAO_REINICIAR = "Catatu e amigos - reiniciar Nginx"
-ACAO_TELEGRAM = "Catatu e amigos - alertas no Telegram"
+ACAO_REINICIAR = "Catatau e amigos - reiniciar Nginx"
+ACAO_TELEGRAM = "Catatau e amigos - alertas no Telegram"
 
 # tipo do valor: 0 = número com casas, 3 = número inteiro
 # pré-processamento: 10 = variação por segundo, 1 = multiplicar
@@ -26,11 +26,11 @@ ITENS = [
     ("proc.num[nginx]", "Serviço Nginx: processos em execução", "Servico", 3, "", None),
 ]
 
-TRIGGER_DISCO_ALTA = "Catatu: disco entre 50% e 60% de uso"
-TRIGGER_DISCO_DESASTRE = "Catatu: disco acima de 60% de uso"
-TRIGGER_CPU = "Catatu: CPU acima de 30% por 1 minuto"
-TRIGGER_MEMORIA = "Catatu: memória acima de 30% por 1 minuto"
-TRIGGER_SERVICO = "Catatu: serviço Nginx parado"
+TRIGGER_DISCO_ALTA = "Catatau: disco entre 50% e 60% de uso"
+TRIGGER_DISCO_DESASTRE = "Catatau: disco acima de 60% de uso"
+TRIGGER_CPU = "Catatau: CPU acima de 30% por 1 minuto"
+TRIGGER_MEMORIA = "Catatau: memória acima de 30% por 1 minuto"
+TRIGGER_SERVICO = "Catatau: serviço Nginx parado"
 
 ALTA, DESASTRE = 4, 5
 
@@ -45,8 +45,8 @@ TRIGGERS = [
 ]
 
 GRAFICOS = [
-    ("Catatu: Disco", [("vfs.fs.size[/dados,total]", "1565C0"), ("vfs.fs.size[/dados,used]", "D32F2F"),
+    ("Catatau: Disco", [("vfs.fs.size[/dados,total]", "1565C0"), ("vfs.fs.size[/dados,used]", "D32F2F"),
                        ("vfs.fs.size[/dados,free]", "2E7D32")]),
-    ("Catatu: CPU", [("lab.cpu.usec", "D32F2F")]),
-    ("Catatu: Memória", [("lab.mem.total", "1565C0"), ("lab.mem.used", "D32F2F"), ("lab.mem.free", "2E7D32")]),
+    ("Catatau: CPU", [("lab.cpu.usec", "D32F2F")]),
+    ("Catatau: Memória", [("lab.mem.total", "1565C0"), ("lab.mem.used", "D32F2F"), ("lab.mem.free", "2E7D32")]),
 ]

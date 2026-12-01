@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Plano de testes do trabalho Zabbix + Nginx (grupo Catatu e amigos).
+"""Plano de testes do trabalho Zabbix + Nginx (grupo Catatau e amigos).
 
 Conferem a configuração (rápidos, não mudam nada):
     1  Portal responde          página inicial e de orientações com HTTP 200
@@ -37,7 +37,7 @@ import time
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, "..", "scripts"))
 import zbx  # noqa: E402
-from catatu import *  # noqa: E402,F403
+from catatau import *  # noqa: E402,F403
 import demo  # noqa: E402
 
 LARGURA = 78

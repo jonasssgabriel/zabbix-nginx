@@ -1,9 +1,16 @@
-Imagens usadas nos slides (prints reais do ambiente):
+Prints reais usados nos slides e no README (tirados em 01/12/2026).
 
-  1-portal.png        -> http://localhost:8081/orientacoes.html
-  grafico-disco.png   -> grafico "Catatu: Disco" no Zabbix
-  grafico-cpu.png     -> grafico "Catatu: CPU"
-  grafico-memoria.png -> grafico "Catatu: Memória"
-  3-problemas.png     -> Monitoring > Problems > History, host do grupo
+portal-inicio.png      página inicial do portal
+1-portal.png           página de orientações
+erro-404.png           orientações com erro 404 (demo.py erro404)
+zbx-host.png           Data collection > Hosts
+zbx-triggers.png       triggers do template
+zbx-acoes.png          Alerts > Actions > Trigger actions
+grafico-disco.png      gráfico de disco
+grafico-cpu.png        gráfico de CPU
+grafico-memoria.png    gráfico de memória
+3-problemas.png        Monitoring > Problems > History
+zbx-painel.png         Dashboards > Catatau e amigos - Nginx
 
-Para trocar, salve outro PNG com o mesmo nome.
+Para trocar um print, salve por cima com o mesmo nome. Nunca capture telas que
+mostrem o token ou o número do chat do Telegram (Media types e mídia do usuário).

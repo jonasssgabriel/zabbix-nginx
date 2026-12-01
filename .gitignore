@@ -11,3 +11,6 @@ __pycache__/
 
 # ferramentas locais
 .playwright-mcp/
+
+# Registro de Execução: tem fotos dos integrantes, fica só no computador
+docs/Registro_de_Execucao_Zabbix_Nginx.docx

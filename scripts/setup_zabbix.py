@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Configura o Zabbix pela API (o mesmo que daria para fazer clicando na tela).
 
-    Tarefa 1    template "Catatu e amigos - Nginx" e host separado do Zabbix Server
+    Tarefa 1    template "Catatau e amigos - Nginx" e host separado do Zabbix Server
     Tarefas 3-5 itens, triggers e gráficos de disco, CPU e memória
     Tarefa 6    item e trigger do serviço, e ação que reinicia o Nginx
     Tarefa 2    ação do Telegram (problema e resolvido)
@@ -18,7 +18,7 @@ import time
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tests"))
 import zbx  # noqa: E402
-from catatu import *  # noqa: E402,F403
+from catatau import *  # noqa: E402,F403
 
 for fluxo in (sys.stdout, sys.stderr):
     fluxo.reconfigure(encoding="utf-8", errors="replace")
@@ -76,7 +76,7 @@ def criar_template(z):
     for nome, severidade, expressao in TRIGGERS:
         garantir(z, "trigger", "triggerid", {"description": [nome]}, {
             "description": nome, "priority": severidade, "expression": expressao.replace("T:", "/%s/" % TEMPLATE),
-            "opdata": "Valor atual: {ITEM.LASTVALUE1}", "tags": [{"tag": "grupo", "value": "catatu"}]},
+            "opdata": "Valor atual: {ITEM.LASTVALUE1}", "tags": [{"tag": "grupo", "value": "catatau"}]},
             {"templateids": [tid]})
     passo("%d triggers" % len(TRIGGERS))
 
@@ -157,11 +157,11 @@ def acao_telegram(z, hid):
         "filter": {"evaltype": 0, "conditions": [{"conditiontype": 1, "operator": 0, "value": hid}]},
         "operations": [mensagem(
             "🔴 PROBLEMA: {EVENT.NAME}",
-            "Grupo: Catatu e amigos\nServidor: {HOST.NAME}\nSeveridade: {EVENT.SEVERITY}\n"
+            "Grupo: Catatau e amigos\nServidor: {HOST.NAME}\nSeveridade: {EVENT.SEVERITY}\n"
             "Início: {EVENT.DATE} {EVENT.TIME}\n{EVENT.OPDATA}")],
         "recovery_operations": [mensagem(
             "✅ RESOLVIDO: {EVENT.NAME}",
-            "Grupo: Catatu e amigos\nServidor: {HOST.NAME}\n"
+            "Grupo: Catatau e amigos\nServidor: {HOST.NAME}\n"
             "Resolvido: {EVENT.RECOVERY.DATE} {EVENT.RECOVERY.TIME}\nDuração: {EVENT.DURATION}")]})
     passo("ação '%s' para todas as triggers do host (problema e resolvido)" % ACAO_TELEGRAM)
 
@@ -202,9 +202,9 @@ def painel(z, hid):
     graficos = {g["name"]: g["graphid"] for g in z.chamar("graph.get", {"output": ["name", "graphid"], "hostids": [hid]})}
     janelas = []
     for n, (nome, _) in enumerate(GRAFICOS):
-        janelas.append({"type": "graph", "name": nome, "x": (n % 2) * 12, "y": (n // 2) * 5, "width": 12, "height": 5,
+        janelas.append({"type": "graph", "name": nome, "x": n * 8, "y": 0, "width": 8, "height": 5,
                         "fields": [{"type": 6, "name": "graphid", "value": graficos[nome]}]})
-    janelas.append({"type": "problems", "name": "Problemas do servidor Nginx", "x": 12, "y": 5, "width": 12,
+    janelas.append({"type": "problems", "name": "Problemas do servidor Nginx", "x": 0, "y": 5, "width": 24,
                     "height": 5, "fields": [{"type": 3, "name": "hostids", "value": hid}]})
     z.chamar("dashboard.create", {"name": PAINEL, "pages": [{"widgets": janelas}]})
     passo("painel '%s' criado" % PAINEL)

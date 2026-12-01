@@ -65,7 +65,7 @@ services:
   # Servidor monitorado: Nginx + Zabbix Agent (ver nginx/Dockerfile)
   nginx:
     build: ./nginx
-    image: catatu/nginx-monitorado
+    image: catatau/nginx-monitorado
     container_name: zabbix-nginx
     init: true
     environment:

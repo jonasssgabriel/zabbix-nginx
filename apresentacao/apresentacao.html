@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catatu e amigos: Zabbix + Nginx</title>
+<title>Catatau e amigos: Zabbix + Nginx</title>
 <link rel="stylesheet" href="fontes.css">
 <style>
 /* Slides desenhados em 1920 x 1080 e escalados para a janela. */
@@ -135,11 +135,11 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
     <h1 class="am">+ Nginx</h1>
   </div>
   <div style="display:flex; flex-direction:column; gap:20px">
-    <p class="t" style="font-size:40px; line-height:1.25; width:1300px">Grupo <b style="color:var(--sig)">Catatu e amigos</b> · Portal interno com Nginx, monitorado e com recuperação automática.</p>
+    <p class="t" style="font-size:40px; line-height:1.25; width:1300px">Grupo <b style="color:var(--sig)">Catatau e amigos</b> · Portal interno com Nginx, monitorado e com recuperação automática.</p>
     <p class="k" style="font-size:30px; color:var(--pap)">Lucas Leal · Samuel Matsukami · David Chaves · Carlos Eduardo · Jonas Gabriel</p>
   </div>
   <div class="fixo" style="position:absolute; left:1872px; top:0; width:48px; height:1080px; background:var(--sig)"></div>
-  <aside>Boa noite! Somos o grupo Catatu e amigos e ficamos com o Nginx. Vamos mostrar um portal interno monitorado pelo Zabbix, com alertas, recuperação automática e a solução de um erro 404.</aside>
+  <aside>Boa noite! Somos o grupo Catatau e amigos e ficamos com o Nginx. Vamos mostrar um portal interno monitorado pelo Zabbix, com alertas, recuperação automática e a solução de um erro 404.</aside>
 </section>
 
 <!-- 2 · desafio -->
@@ -161,7 +161,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
       <div class="rw"><p class="bdg" style="background:var(--red); color:#fff">!</p><p class="t">Problema do grupo: página com <b>erro 404</b></p></div>
     </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">02</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">02</p>
   <aside>Nosso cenário é a empresa ConectaTI, que publica avisos e orientações em um portal interno feito com Nginx. O trabalho pede seis tarefas: template, Telegram, disco, CPU, memória e o serviço com reinício automático. Além disso, o nosso grupo precisa resolver um erro 404 na página de orientações.</aside>
 </section>
 
@@ -169,22 +169,26 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <section id="s3" class="ink" data-quem="Lucas Leal" data-titulo="Nginx: o que é e por que monitorar">
   <p class="loc">O serviço</p>
   <h2>Nginx: o que é e por que monitorar</h2>
-  <div class="g2" style="flex:1; margin-top:24px; gap:0 64px">
-    <div class="card" style="gap:28px">
-      <h3 class="am">O que é</h3>
-      <p class="t" style="font-size:34px">Servidor web de alto desempenho.</p>
-      <p class="t" style="font-size:34px">Também funciona como <b style="color:var(--pap)">proxy reverso</b> e <b style="color:var(--pap)">balanceador de carga</b>.</p>
-      <p class="t" style="font-size:34px">Aqui ele publica o portal da empresa.</p>
+  <div class="row" style="flex:1; margin-top:8px; gap:48px">
+    <div style="width:760px; display:flex; flex-direction:column; gap:24px; justify-content:center">
+      <div class="card" style="gap:14px; padding:30px 40px">
+        <h3 class="am">O que é</h3>
+        <p class="t">Servidor web de alto desempenho, que também funciona como <b style="color:var(--pap)">proxy reverso</b> e <b style="color:var(--pap)">balanceador de carga</b>.</p>
+      </div>
+      <div class="card" style="gap:14px; padding:30px 40px">
+        <h3 class="am">Por que monitorar</h3>
+        <p class="t"><span class="k">01</span>&nbsp; Saber se o serviço está <b style="color:var(--pap)">no ar</b></p>
+        <p class="t"><span class="k">02</span>&nbsp; Ver se <b style="color:var(--pap)">disco, CPU e memória</b> aguentam</p>
+        <p class="t"><span class="k">03</span>&nbsp; Receber <b style="color:var(--pap)">alerta</b> na hora</p>
+        <p class="t"><span class="k">04</span>&nbsp; <b style="color:var(--pap)">Recuperar</b> sem depender de alguém</p>
+      </div>
     </div>
-    <div class="card" style="gap:28px">
-      <h3 class="am">Por que monitorar</h3>
-      <p class="t" style="font-size:34px"><span class="k" style="font-size:34px">01</span>&nbsp; Saber se o serviço está <b style="color:var(--pap)">no ar</b></p>
-      <p class="t" style="font-size:34px"><span class="k" style="font-size:34px">02</span>&nbsp; Ver se <b style="color:var(--pap)">disco, CPU e memória</b> aguentam</p>
-      <p class="t" style="font-size:34px"><span class="k" style="font-size:34px">03</span>&nbsp; Receber <b style="color:var(--pap)">alerta</b> na hora</p>
-      <p class="t" style="font-size:34px"><span class="k" style="font-size:34px">04</span>&nbsp; <b style="color:var(--pap)">Recuperar</b> sem depender de alguém</p>
+    <div class="f1" style="display:flex; flex-direction:column; gap:16px; justify-content:center">
+      <img class="fig" src="img/portal-inicio.png" alt="Página inicial do portal servida pelo Nginx" style="width:856px">
+      <p class="mu">O portal publicado pelo nosso Nginx (porta 8081)</p>
     </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">03</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">03</p>
   <aside>O Nginx é um servidor web muito usado, que também serve como proxy reverso e balanceador de carga. No nosso trabalho ele publica o portal da empresa. Monitoramos para saber se está no ar, se o servidor tem recursos, ser avisado na hora e recuperar o serviço automaticamente.</aside>
 </section>
 
@@ -224,7 +228,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
     <div class="nd" style="left:1300px; top:330px; transform:translateY(-10px)"><p class="n1">Zabbix Agent</p><p class="n2">porta 10050</p></div>
     <p class="leg" style="left:1070px; top:545px; color:#C8321D; width:570px">Server → Agent: coleta os dados e manda reiniciar</p>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">04</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">04</p>
   <aside>Tudo roda em containers Docker na rede zabbix-net. O Zabbix Server guarda os dados no PostgreSQL, mostra tudo na interface web e envia os alertas ao Telegram. O servidor monitorado é um container separado, com o Nginx e o Zabbix Agent. O Server pergunta os dados ao Agent e, se o Nginx parar, manda o Agent iniciá-lo.</aside>
 </section>
 
@@ -234,14 +238,14 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
   <h2>Componentes</h2>
   <div style="display:flex; flex-direction:column; margin-top:4px">
     <div class="tr h" style="grid-template-columns:420px 640px 1fr"><p class="mu">componente</p><p class="mu">imagem docker</p><p class="mu">função</p></div>
-    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:22px 0"><h3>Zabbix Server</h3><p class="mu" style="color:var(--pap)">zabbix-server-pgsql:6.4</p><p class="s">Avalia triggers e executa ações</p></div>
-    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:22px 0"><h3>Zabbix Frontend</h3><p class="mu" style="color:var(--pap)">zabbix-web-nginx-pgsql:6.4</p><p class="s">Interface web</p></div>
-    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:22px 0"><h3>PostgreSQL</h3><p class="mu" style="color:var(--pap)">postgres:15</p><p class="s">Configuração e histórico</p></div>
-    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:22px 0"><h3>Zabbix Agent</h3><p class="mu" style="color:var(--pap)">zabbix-agent:6.4</p><p class="s">Monitora o próprio Zabbix Server</p></div>
-    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:22px 0"><h3 class="am">Servidor Nginx</h3><p class="mu" style="color:var(--sig)">nossa: agent 6.4 + nginx</p><p class="s">1 CPU, 512 MB, disco de 100 MB</p></div>
+    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:32px 0"><h3>Zabbix Server</h3><p class="mu" style="color:var(--pap)">zabbix-server-pgsql:6.4</p><p class="s">Avalia triggers e executa ações</p></div>
+    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:32px 0"><h3>Zabbix Frontend</h3><p class="mu" style="color:var(--pap)">zabbix-web-nginx-pgsql:6.4</p><p class="s">Interface web</p></div>
+    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:32px 0"><h3>PostgreSQL</h3><p class="mu" style="color:var(--pap)">postgres:15</p><p class="s">Configuração e histórico</p></div>
+    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:32px 0"><h3>Zabbix Agent</h3><p class="mu" style="color:var(--pap)">zabbix-agent:6.4</p><p class="s">Monitora o próprio Zabbix Server</p></div>
+    <div class="tr" style="grid-template-columns:420px 640px 1fr; padding:32px 0"><h3 class="am">Servidor Nginx</h3><p class="mu" style="color:var(--sig)">nossa: agent 6.4 + nginx</p><p class="s">1 CPU, 512 MB, disco de 100 MB</p></div>
   </div>
   <p class="mu" style="margin-top:8px">Zabbix Proxy: não usamos. Ele entraria em uma filial, coletando no local e enviando ao Server.</p>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">05</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">05</p>
   <aside>São cinco containers do monitoramento. O Server avalia as triggers e executa as ações. O Frontend é a interface. O PostgreSQL guarda os dados. Um Agent monitora o próprio Zabbix. E o servidor Nginx é uma imagem que montamos, com limite de 1 CPU, 512 MB de memória e um disco de 100 MB. Não usamos o Zabbix Proxy, que serviria para monitorar uma filial.</aside>
 </section>
 
@@ -249,22 +253,19 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <section id="s6" class="pap" data-quem="Samuel Matsukami" data-titulo="Tarefa 1: template e host">
   <p class="loc">Tarefa 1</p>
   <h2>Nosso template e o host</h2>
-  <div class="row" style="flex:1; margin-top:16px; gap:64px">
-    <div class="f1" style="display:flex; flex-direction:column; justify-content:center">
-      <div class="rw"><p class="bdg">1</p><p class="t" style="font-size:32px">Template <b>Catatu e amigos - Nginx</b></p></div>
-      <div class="rw"><p class="bdg">2</p><p class="t" style="font-size:32px"><b>10 itens</b>, <b>5 triggers</b> e <b>3 gráficos</b></p></div>
-      <div class="rw"><p class="bdg">3</p><p class="t" style="font-size:32px">Host <b>Catatu e amigos - Servidor Nginx</b></p></div>
-      <div class="rw"><p class="bdg">4</p><p class="t" style="font-size:32px">Agent por DNS: <b>zabbix-nginx</b>, fora do Zabbix Server</p></div>
-      <div class="rw"><p class="bdg">5</p><p class="t" style="font-size:32px">Extra: template <b>ICMP Ping</b></p></div>
+  <div style="display:grid; grid-template-columns:1fr 1fr; column-gap:64px">
+    <div>
+      <div class="rw" style="padding:12px 0"><p class="bdg">1</p><p class="t">Template <b>Catatau e amigos - Nginx</b></p></div>
+      <div class="rw" style="padding:12px 0; border-bottom:1px solid var(--ink)"><p class="bdg">2</p><p class="t"><b>10 itens</b>, <b>5 triggers</b> e <b>3 gráficos</b></p></div>
     </div>
-    <div class="card" style="width:640px; background:var(--ink); justify-content:center; gap:28px">
-      <h3 style="color:var(--pap)">Um comando cria tudo</h3>
-      <p class="cl am" style="font-size:27px">$ python scripts/setup_zabbix.py</p>
-      <p class="s" style="color:#C9C7BE">O script usa a API do Zabbix: cria template, host, ações e painel.</p>
-      <p class="s" style="color:#C9C7BE">Na tela: <b style="color:var(--pap)">Data collection → Templates</b> e <b style="color:var(--pap)">Hosts</b>.</p>
+    <div>
+      <div class="rw" style="padding:12px 0"><p class="bdg">3</p><p class="t">Host <b>zabbix-nginx</b>, fora do Zabbix Server</p></div>
+      <div class="rw" style="padding:12px 0; border-bottom:1px solid var(--ink)"><p class="bdg">4</p><p class="t">Com <b>ICMP Ping</b>: 13 itens e 8 triggers</p></div>
     </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">06</p>
+  <img class="fig" src="img/zbx-host.png" alt="Host do Nginx no Zabbix, com o template do grupo" style="width:1664px">
+  <img class="fig" src="img/zbx-triggers.png" alt="As cinco triggers do template" style="width:1360px; align-self:center">
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">06</p>
   <aside>Na tarefa 1 criamos um template com o nome do grupo e do serviço, com dez itens, cinco triggers e três gráficos. Vinculamos ao host do servidor Nginx, que é um container diferente do Zabbix Server, e adicionamos o ICMP Ping. Automatizamos tudo com um script que usa a API do Zabbix, e dá para conferir cada item na tela.</aside>
 </section>
 
@@ -313,21 +314,21 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <section id="s9" class="ink" data-quem="Carlos Eduardo" data-titulo="Tarefa 6: serviço e recuperação">
   <p class="loc">Tarefa 6</p>
   <h2>Serviço e recuperação automática</h2>
-  <div class="g2" style="flex:1; margin-top:16px; gap:0 56px; grid-template-columns:760px 1fr">
+  <div class="g2" style="gap:0 56px; grid-template-columns:760px 1fr">
     <div style="display:flex; flex-direction:column; justify-content:center">
-      <div class="rw"><p class="bdg">1</p><p class="t">O Nginx <b style="color:var(--pap)">para</b></p></div>
-      <div class="rw"><p class="bdg">2</p><p class="t">Trigger <b style="color:#E8624D">Desastre</b> em cerca de 10 s</p></div>
-      <div class="rw"><p class="bdg">3</p><p class="t">Alerta no <b style="color:var(--pap)">Telegram</b></p></div>
-      <div class="rw"><p class="bdg">4</p><p class="t">Ação manda o Agent <b style="color:var(--pap)">iniciar o Nginx</b></p></div>
-      <div class="rw"><p class="bdg">5</p><p class="t">Serviço volta e chega o <b style="color:var(--pap)">resolvido</b></p></div>
+      <div class="rw" style="padding:8px 0"><p class="bdg">1</p><p class="t">O Nginx <b style="color:var(--pap)">para</b></p></div>
+      <div class="rw" style="padding:8px 0"><p class="bdg">2</p><p class="t">Trigger <b style="color:#E8624D">Desastre</b> em cerca de 10 s</p></div>
+      <div class="rw" style="padding:8px 0"><p class="bdg">3</p><p class="t">Alerta no <b style="color:var(--pap)">Telegram</b></p></div>
+      <div class="rw" style="padding:8px 0"><p class="bdg">4</p><p class="t">Ação manda o Agent <b style="color:var(--pap)">iniciar o Nginx</b></p></div>
+      <div class="rw" style="padding:8px 0"><p class="bdg">5</p><p class="t">Serviço volta e chega o <b style="color:var(--pap)">resolvido</b></p></div>
     </div>
-    <div style="display:flex; flex-direction:column; gap:24px; justify-content:center">
-      <div class="code">
+    <div style="display:flex; flex-direction:column; gap:20px; justify-content:center">
+      <div class="code" style="padding:20px 32px">
         <p class="cl cm"># item e trigger</p>
         <p class="cl">proc.num[nginx]</p>
         <p class="cl">last() = <span class="am">0</span>  →  Desastre</p>
       </div>
-      <div class="code">
+      <div class="code" style="padding:20px 32px">
         <p class="cl cm"># o agente só aceita este comando</p>
         <p class="cl">AllowKey=system.run[</p>
         <p class="cl">  <span class="am">/usr/local/bin/recuperar-nginx.sh</span>]</p>
@@ -335,7 +336,8 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
       </div>
     </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">09</p>
+  <img class="fig" src="img/zbx-acoes.png" alt="As duas ações no Zabbix: Telegram e reiniciar Nginx" style="width:1664px">
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">09</p>
   <aside>O item conta quantos processos do Nginx existem. Se for zero, a trigger de Desastre dispara. Duas ações rodam: uma avisa no Telegram e outra manda o Zabbix Agent executar o script que inicia o Nginx. Por segurança, o agente só aceita esse comando e recusa qualquer outro. Quando o serviço volta, o problema é resolvido e sai a notificação de recuperação.</aside>
 </section>
 
@@ -351,13 +353,13 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
       <div class="rw"><p class="bdg">4</p><p class="t" style="font-size:32px">Ação para <b>todas as triggers</b> do host</p></div>
       <div class="rw"><p class="bdg">5</p><p class="t" style="font-size:32px">Uma mensagem no <b>problema</b> e outra no <b>resolvido</b></p></div>
     </div>
-    <div class="card" style="width:680px; background:var(--ink); justify-content:center; gap:30px">
-      <p class="mu" style="color:#9A988F">formato das mensagens</p>
-      <div class="msg"><p><b>🔴 PROBLEMA: Catatu: serviço Nginx parado</b></p><p>Grupo: Catatu e amigos</p><p>Servidor: Catatu e amigos - Servidor Nginx</p><p>Severidade: Disaster</p></div>
-      <div class="msg"><p><b>✅ RESOLVIDO: Catatu: serviço Nginx parado</b></p><p>Grupo: Catatu e amigos</p><p>Duração: tempo do problema</p></div>
+    <div class="card" style="width:760px; background:var(--ink); justify-content:center; gap:22px; padding:28px 40px">
+      <p class="mu" style="color:#9A988F">texto enviado pelo Zabbix em 01/12, às 00:47</p>
+      <div class="msg"><p><b>🔴 PROBLEMA: Catatau: serviço Nginx parado</b></p><p>Grupo: Catatau e amigos</p><p>Servidor: Catatau e amigos - Servidor Nginx</p><p>Severidade: Disaster</p><p>Início: 2026.12.01 00:47:12</p><p>Valor atual: 0</p></div>
+      <div class="msg"><p><b>✅ RESOLVIDO: Catatau: serviço Nginx parado</b></p><p>Grupo: Catatau e amigos</p><p>Servidor: Catatau e amigos - Servidor Nginx</p><p>Resolvido: 2026.12.01 00:47:22</p><p>Duração: 10s</p></div>
     </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">10</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">10</p>
   <aside>Para o Telegram, criamos um bot no BotFather. O token fica em um arquivo que não vai para o GitHub. No Zabbix habilitamos a mídia Telegram para o usuário Admin e criamos uma ação que vale para todas as triggers do host: ela manda uma mensagem quando o problema abre e outra quando é resolvido.</aside>
 </section>
 
@@ -395,19 +397,25 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <section id="s12" class="ink" data-quem="Jonas Gabriel" data-titulo="Problema do grupo: erro 404">
   <p class="loc">Problema específico</p>
   <h2>Página de orientações com erro 404</h2>
-  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:40px; margin-top:8px">
-    <div class="card" style="padding:32px; gap:14px"><h3 class="am">1 · Simular</h3><p class="s">Renomeamos o arquivo para <b style="color:var(--pap)">orientacao.html</b> (sem o "s").</p><p class="mu">demo.py erro404</p></div>
-    <div class="card" style="padding:32px; gap:14px"><h3 class="am">2 · Identificar</h3><p class="s">Nginx rodando, início com 200, orientações com <b style="color:#E8624D">404</b>. O log mostra a causa.</p><p class="mu">demo.py diagnostico</p></div>
-    <div class="card" style="padding:32px; gap:14px"><h3 class="am">3 · Corrigir</h3><p class="s">Devolvemos o nome certo ao arquivo e a página volta com <b style="color:var(--pap)">HTTP 200</b>.</p><p class="mu">demo.py corrigir</p></div>
+  <div style="display:grid; grid-template-columns:1fr 1fr 1fr; column-gap:40px">
+    <div class="card" style="padding:22px 28px; gap:10px"><h3 class="am">1 · Simular</h3><p class="s">Renomeamos o arquivo para <b style="color:var(--pap)">orientacao.html</b> (sem o "s").</p><p class="mu">demo.py erro404</p></div>
+    <div class="card" style="padding:22px 28px; gap:10px"><h3 class="am">2 · Identificar</h3><p class="s">Nginx rodando, início com 200, orientações com <b style="color:#E8624D">404</b>. O log mostra a causa.</p><p class="mu">demo.py diagnostico</p></div>
+    <div class="card" style="padding:22px 28px; gap:10px"><h3 class="am">3 · Corrigir</h3><p class="s">Devolvemos o nome certo ao arquivo e a página volta com <b style="color:var(--pap)">HTTP 200</b>.</p><p class="mu">demo.py corrigir</p></div>
   </div>
-  <div class="code" style="gap:4px">
-    <p class="cl cm"># saída real do diagnóstico</p>
-    <p class="cl">HTTP 200   /index.html</p>
-    <p class="cl">HTTP <span class="am">404</span>   /orientacoes.html</p>
-    <p class="cl">[error] open() "/usr/share/nginx/html/<span class="am">orientacoes.html</span>" failed</p>
-    <p class="cl">        (2: <span class="am">No such file or directory</span>)</p>
-    <p class="cl">$ ls /usr/share/nginx/html</p>
-    <p class="cl">index.html   <span class="am">orientacao.html</span>   portal.css</p>
+  <div class="row" style="gap:40px; align-items:stretch">
+    <div class="code" style="gap:4px; width:1070px; flex:none">
+      <p class="cl cm"># saída real do diagnóstico</p>
+      <p class="cl">HTTP 200   /index.html</p>
+      <p class="cl">HTTP <span class="am">404</span>   /orientacoes.html</p>
+      <p class="cl">[error] open() "/usr/share/nginx/html/<span class="am">orientacoes.html</span>" failed</p>
+      <p class="cl">        (2: <span class="am">No such file or directory</span>)</p>
+      <p class="cl">$ ls /usr/share/nginx/html</p>
+      <p class="cl">index.html   <span class="am">orientacao.html</span>   portal.css</p>
+    </div>
+    <div class="f1" style="display:flex; flex-direction:column; gap:12px; justify-content:center">
+      <img class="fig" src="img/erro-404.png" alt="Navegador mostrando 404 Not Found" style="width:100%">
+      <p class="mu">No navegador: orientacoes.html</p>
+    </div>
   </div>
   <p class="foot">O serviço não parou: reiniciar não resolveria.</p><p class="pg">12</p>
   <aside>O problema do nosso grupo é a página de orientações retornando 404 com o Nginx funcionando. Para simular, renomeamos o arquivo. Para identificar, confirmamos que o serviço está rodando, que a página inicial responde e olhamos o log de erros: o Nginx procura orientacoes.html e não encontra. Listando a pasta vemos o nome errado. Corrigimos o nome e a página volta. Reiniciar o serviço não resolveria.</aside>
@@ -449,7 +457,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
   <img class="fig" src="img/3-problemas.png" alt="Histórico de problemas no Zabbix" style="width:1664px; margin-top:8px">
   <div class="code" style="gap:6px">
     <p class="cl cm"># log da recuperação automática no servidor Nginx</p>
-    <p class="cl">30/11/2026 23:29:28 <span class="am">nginx iniciado pelo Zabbix</span></p>
+    <p class="cl">01/12/2026 00:47:14 <span class="am">nginx iniciado pelo Zabbix</span></p>
   </div>
   <p class="foot">Monitoring → Problems → History</p><p class="pg">14</p>
   <aside>Este é o histórico real do Zabbix: disco, CPU, memória e serviço abriram problema e depois aparecem como resolvidos. E este é o registro do servidor mostrando que o próprio Zabbix iniciou o Nginx.</aside>
@@ -459,13 +467,19 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
 <section id="s15" class="pap" data-quem="Jonas Gabriel" data-titulo="Conclusão">
   <p class="loc">Fechamento</p>
   <h2>Conclusão</h2>
-  <div style="display:flex; flex-direction:column; margin-top:16px">
-    <div class="rw"><p class="big" style="font-size:72px; width:120px">1</p><p class="t" style="font-size:34px">Um <b>template próprio</b> reúne tudo o que o servidor precisa.</p></div>
-    <div class="rw"><p class="big" style="font-size:72px; width:120px">2</p><p class="t" style="font-size:34px">Com <b>ações</b>, o Zabbix não só avisa: ele <b>corrige</b>.</p></div>
-    <div class="rw"><p class="big" style="font-size:72px; width:120px">3</p><p class="t" style="font-size:34px">Serviço no ar não garante site certo: o <b>404</b> exige olhar os <b>logs</b>.</p></div>
-    <div class="rw"><p class="big" style="font-size:72px; width:120px">4</p><p class="t" style="font-size:34px">Com <b>Docker</b>, o ambiente sobe igual em qualquer computador.</p></div>
+  <div class="row" style="flex:1; margin-top:8px; gap:56px">
+    <div style="width:720px; display:flex; flex-direction:column; justify-content:center">
+      <div class="rw"><p class="big" style="font-size:64px; width:72px; flex:none">1</p><p class="t">Um <b>template próprio</b> reúne tudo o que o servidor precisa.</p></div>
+      <div class="rw"><p class="big" style="font-size:64px; width:72px; flex:none">2</p><p class="t">Com <b>ações</b>, o Zabbix não só avisa: ele <b>corrige</b>.</p></div>
+      <div class="rw"><p class="big" style="font-size:64px; width:72px; flex:none">3</p><p class="t">Serviço no ar não garante site certo: o <b>404</b> exige olhar os <b>logs</b>.</p></div>
+      <div class="rw"><p class="big" style="font-size:64px; width:72px; flex:none">4</p><p class="t">Com <b>Docker</b>, o ambiente sobe igual em qualquer computador.</p></div>
+    </div>
+    <div class="f1" style="display:flex; flex-direction:column; gap:12px; justify-content:center">
+      <img class="fig" src="img/zbx-painel.png" alt="Painel do grupo no Zabbix" style="width:888px">
+      <p class="mu">Nosso painel no Zabbix</p>
+    </div>
   </div>
-  <p class="foot">Catatu e amigos · G2</p><p class="pg">15</p>
+  <p class="foot">Catatau e amigos · G2</p><p class="pg">15</p>
   <aside>Concluindo: um template próprio organiza o monitoramento; as ações fazem o Zabbix avisar e também corrigir; o erro 404 mostrou que serviço no ar não garante que o site esteja certo, e os logs ajudam a achar a causa; e o Docker deixa o ambiente fácil de repetir.</aside>
 </section>
 
@@ -475,7 +489,7 @@ svg.fios { position:absolute; left:0; top:0; overflow:visible; pointer-events:no
   <div>
     <h1 style="color:var(--ink); font-size:300px">Obrigado.</h1>
   </div>
-  <p class="k" style="font-size:28px; color:var(--ink)">Catatu e amigos: Lucas Leal · Samuel Matsukami · David Chaves · Carlos Eduardo · Jonas Gabriel</p>
+  <p class="k" style="font-size:28px; color:var(--ink)">Catatau e amigos: Lucas Leal · Samuel Matsukami · David Chaves · Carlos Eduardo · Jonas Gabriel</p>
   <aside>Obrigado! Ficamos à disposição para perguntas.</aside>
 </section>
 
