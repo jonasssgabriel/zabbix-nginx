@@ -1,0 +1,13 @@
+# segredos
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# arquivos de entrega gerados
+*.zip
+
+# ferramentas locais
+.playwright-mcp/

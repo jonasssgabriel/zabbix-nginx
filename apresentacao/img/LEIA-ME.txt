@@ -1,0 +1,9 @@
+Imagens usadas nos slides (prints reais do ambiente):
+
+  1-portal.png        -> http://localhost:8081/orientacoes.html
+  grafico-disco.png   -> grafico "Catatu: Disco" no Zabbix
+  grafico-cpu.png     -> grafico "Catatu: CPU"
+  grafico-memoria.png -> grafico "Catatu: Memória"
+  3-problemas.png     -> Monitoring > Problems > History, host do grupo
+
+Para trocar, salve outro PNG com o mesmo nome.
